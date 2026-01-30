@@ -1,12 +1,12 @@
-Android IT Ticketing System - Project Proposal - CSTP 2205
+# Android IT Ticketing System - Project Proposal - CSTP 2205
 
-Overview of the Project: 
+# Overview of the Project: 
 
 The project entails creating an IT Ticketing System for Android. This system enables employees to submit IT support tickets through an Android app, while IT support personnel can access, update, and resolve these tickets. The app targets around 20 internal users and is being developed by a team of three developers within an 8 to 12-week timeframe. The focus is on core features to streamline delivery and reduce complexity.
 
-Project Scope:
+## Project Scope:
 
-Inclusions:
+### Inclusions:
 - Development of an Android app with Kotlin
 - Implementation of secure authentication
 - Functionality to create, view, and update IT tickets
@@ -14,21 +14,22 @@ Inclusions:
 - Utilization of a MongoDB cloud database
 - Intuitive UI
 
-Exclusions: (future features)
+### Exclusions: (future features)
 - Push notifications
 - File uploads
 - Web admin dashboard
 - Analytics and reporting
 
-System Architecture: 
+## System Architecture: 
 The system architecture is based on a client-server model. The Android app communicates with a backend web service via HTTPS using REST APIs. The backend manages authentication, business processes, and data retrieval, with all data stored in MongoDB Atlas.
 
-Backend Web Service:
+## Backend Web Service:
 The backend is created using Ktor, a lightweight Kotlin web framework. It offers RESTful endpoints for authentication and ticket management, implementing JWT for security.
 
-Database Setup: 
+##vDatabase Setup: 
 MongoDB Atlas serves as the database, with two primary collections: Users and Tickets. MongoDB was chosen for its adaptability and seamless integration with Kotlin.
-Project Timeline: 
+
+## Project Timeline: 
 The project spans 8-12 weeks, divided into three two-week sprints:
 - Sprint 1: Setup, UI and architectural planning, Ticket creation and viewing features
 - Sprint 2: Authentication mechanisms and lifecycle management, Ticket creation and viewing features
@@ -46,20 +47,20 @@ Bhupinder:
 - Next Steps: Finalize ticket screens and integration
 - Challenges: Aligning API responses, Learning curve of new technologies
 
-Michael:
+Salvador:
 - Contributions: Backend API development and MongoDB configuration
 - Next Steps: Implement authentication and validation
 - Challenges: Learning curve of new technologies
 
-Salvador:
+Michael:
 - Contributions: Authentication system development and integration
 - Next Steps: Testing and deployment tasks
 - Challenges: Deployment setup configurations, Learning curve of new technologies
 
 
 Tools
-Jira Story – https://wond3r.atlassian.net/jira/software/projects/ITS/boards/34/timeline
-MongoDB Atlas - mongodb+srv://xxdb_user:xx@wond3r.ffwy0co.mongodb.net/?appName=Wond3r
-GitHub - https://github.com/bsa-13/ITTick-Wonder3
-Node.js – Hosted at AWS LightSail
+- Jira Story – https://wond3r.atlassian.net/jira/software/projects/ITS/boards/34/timeline
+- MongoDB Atlas - mongodb+srv://xxdb_user:xx@wond3r.ffwy0co.mongodb.net/?appName=Wond3r
+- GitHub - https://github.com/bsa-13/ITTick-Wonder3
+- Node.js – Hosted at AWS LightSail
 
