@@ -37,7 +37,7 @@ The project spans 8-12 weeks, divided into three two-week sprints:
 
 Challenges: scheduling of story, considering dependencies
 
-Developer Updates:
+### Developer Updates:
 1. What have I contributed since the last time we met?  (Contribution)
 2. What will I have contributed before the next we meet? (Next Steps)
 3. What am I stuck with that the team can help me with? (Challenges)
